@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550" role="img" aria-label="Smart Lost-and-Found: campus web app that matches lost and found items automatically">
+<defs>
+  <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f172a"><animate attributeName="stop-color" values="#0f172a;#0b1b2e;#0f172a" dur="10s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#1e1b4b"><animate attributeName="stop-color" values="#1e1b4b;#2a1240;#1e1b4b" dur="10s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <linearGradient id="lbd" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#36bcf7"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="ttl" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#36bcf7"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#36bcf7" stop-opacity="0"/><stop offset=".5" stop-color="#36bcf7" stop-opacity=".55"/><stop offset="1" stop-color="#36bcf7" stop-opacity="0"/></linearGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#36bcf7"/></linearGradient>
+  <linearGradient id="trk" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+  <radialGradient id="orb1"><stop offset="0" stop-color="#f59e0b" stop-opacity=".35"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="orb2"><stop offset="0" stop-color="#36bcf7" stop-opacity=".3"/><stop offset="1" stop-color="#36bcf7" stop-opacity="0"/></radialGradient>
+  <filter id="lgw" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#94a3b8" opacity=".12"/>
+    <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="26 0" dur="5s" repeatCount="indefinite"/></pattern>
+  <clipPath id="lclip"><rect x="2" y="2" width="996" height="546" rx="20"/></clipPath>
+  <clipPath id="pclip"><rect x="530" y="40" width="435" height="320" rx="14"/></clipPath>
+</defs>
+<style>
+  .f{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
+  .m{font-family:'Cascadia Code','Fira Code',Consolas,'Courier New',monospace}
+  .t{font-weight:800;font-size:38px;fill:url(#ttl)}
+  .s{font-weight:500;font-size:17px;fill:#94a3b8}
+  .li{font-weight:500;font-size:17px;fill:#e2e8f0;opacity:0;animation:in .6s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+  .sm{font-size:12px;fill:#64748b}
+  .tag{font-weight:800;font-size:11px;letter-spacing:1.5px}
+  .it{font-weight:700;font-size:14px;fill:#f1f5f9}
+  .mt{font-size:12px;fill:#94a3b8}
+  .lb{font-size:13px;fill:#cbd5e1}
+  .pt{font-weight:700;font-size:13px;fill:#36bcf7}
+  .big{font-weight:800;font-size:40px;fill:#fff}
+  .st{font-weight:600;font-size:14px;fill:#94a3b8}
+
+  .float{animation:fl 6s ease-in-out infinite}
+  @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .float2{animation:fl 6s ease-in-out -3s infinite}
+
+  /* 8 s match story */
+  .beam{animation:bm 8s linear infinite}
+  @keyframes bm{0%{transform:translateX(0);opacity:0}2%{opacity:1}20%{transform:translateX(400px);opacity:1}22%,100%{transform:translateX(400px);opacity:0}}
+  .link{stroke-dasharray:60;animation:lk 8s ease infinite}
+  @keyframes lk{0%,12%{stroke-dashoffset:60;opacity:1}20%,90%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+  .hub{transform-box:fill-box;transform-origin:center;animation:hb 8s ease infinite}
+  @keyframes hb{0%,18%{transform:scale(0)}22%{transform:scale(1.4)}25%,90%{transform:scale(1)}96%,100%{transform:scale(0)}}
+  .b{transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}
+  .b1{animation:b1 8s cubic-bezier(.2,.8,.2,1) infinite}
+  .b2{animation:b2 8s cubic-bezier(.2,.8,.2,1) infinite}
+  .b3{animation:b3 8s cubic-bezier(.2,.8,.2,1) infinite}
+  .b4{animation:b4 8s cubic-bezier(.2,.8,.2,1) infinite}
+  @keyframes b1{0%,21%{transform:scaleX(0)}28%,92%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+  @keyframes b2{0%,28%{transform:scaleX(0)}35%,92%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+  @keyframes b3{0%,35%{transform:scaleX(0)}42%,92%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+  @keyframes b4{0%,42%{transform:scaleX(0)}49%,92%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+  .p1{opacity:0;animation:q1 8s infinite} .p2{opacity:0;animation:q2 8s infinite}
+  .p3{opacity:0;animation:q3 8s infinite} .p4{opacity:0;animation:q4 8s infinite}
+  @keyframes q1{0%,26%{opacity:0}28%,92%{opacity:1}96%,100%{opacity:0}}
+  @keyframes q2{0%,33%{opacity:0}35%,92%{opacity:1}96%,100%{opacity:0}}
+  @keyframes q3{0%,40%{opacity:0}42%,92%{opacity:1}96%,100%{opacity:0}}
+  @keyframes q4{0%,47%{opacity:0}49%,92%{opacity:1}96%,100%{opacity:0}}
+  .n0{animation:n0 8s steps(1) infinite} .n40{opacity:0;animation:n40 8s steps(1) infinite}
+  .n60{opacity:0;animation:n60 8s steps(1) infinite} .n80{opacity:0;animation:n80 8s steps(1) infinite}
+  .n100{opacity:0;animation:n100 8s steps(1) infinite}
+  @keyframes n0{0%{opacity:1}28%{opacity:0}96%{opacity:1}}
+  @keyframes n40{0%{opacity:0}28%{opacity:1}35%{opacity:0}}
+  @keyframes n60{0%{opacity:0}35%{opacity:1}42%{opacity:0}}
+  @keyframes n80{0%{opacity:0}42%{opacity:1}49%{opacity:0}}
+  @keyframes n100{0%{opacity:0}49%{opacity:1}96%{opacity:0}}
+  .badge{transform-box:fill-box;transform-origin:center;opacity:0;animation:bd 8s cubic-bezier(.3,1.6,.5,1) infinite}
+  @keyframes bd{0%,50%{opacity:0;transform:scale(.3)}55%{opacity:1;transform:scale(1.12)}58%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.3)}}
+  .ring{transform-box:fill-box;transform-origin:center;opacity:0;animation:rg 8s ease-out infinite}
+  @keyframes rg{0%,54%{opacity:0;transform:scale(1)}55%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.6)}}
+  .code{opacity:0;animation:cd 8s infinite}
+  @keyframes cd{0%,62%{opacity:0;transform:translateY(6px)}66%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+  .card{animation:cg 8s infinite}
+  @keyframes cg{0%,52%{stroke-width:1.5}56%,90%{stroke-width:2.5}96%,100%{stroke-width:1.5}}
+
+  /* pipeline */
+  .prog{transform-box:fill-box;transform-origin:left center;animation:pg 8s cubic-bezier(.5,0,.3,1) infinite}
+  @keyframes pg{0%{transform:scaleX(0)}88%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  .k{opacity:.25;transform-box:fill-box;transform-origin:center}
+  .k1{animation:k1 8s infinite}.k2{animation:k2 8s infinite}.k3{animation:k3 8s infinite}.k4{animation:k4 8s infinite}.k5{animation:k5 8s infinite}
+  @keyframes k1{0%{opacity:.25;transform:scale(1)}2%{opacity:1;transform:scale(1.35)}6%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+  @keyframes k2{0%,21%{opacity:.25;transform:scale(1)}23%{opacity:1;transform:scale(1.35)}27%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+  @keyframes k3{0%,43%{opacity:.25;transform:scale(1)}45%{opacity:1;transform:scale(1.35)}49%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+  @keyframes k4{0%,65%{opacity:.25;transform:scale(1)}67%{opacity:1;transform:scale(1.35)}71%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+  @keyframes k5{0%,86%{opacity:.25;transform:scale(1)}88%{opacity:1;transform:scale(1.35)}92%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+  .comet{animation:cm 8s cubic-bezier(.5,0,.3,1) infinite}
+  @keyframes cm{0%{transform:translateX(0);opacity:1}88%{transform:translateX(800px);opacity:1}94%,100%{transform:translateX(800px);opacity:0}}
+
+  .tw{animation:tw ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.1}50%{opacity:.8}}
+  .blink{animation:bl 1.2s steps(1) infinite}
+  @keyframes bl{50%{opacity:0}}
+</style>
+
+<g clip-path="url(#lclip)">
+  <rect width="1000" height="550" fill="url(#lbg)"/>
+  <rect width="1000" height="550" fill="url(#dots)"/>
+  <circle cx="120" cy="480" r="170" fill="url(#orb1)"><animate attributeName="cx" values="120;220;120" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="880" cy="60" r="190" fill="url(#orb2)"><animate attributeName="cy" values="60;140;60" dur="12s" repeatCount="indefinite"/></circle>
+  <circle cx="470" cy="60" r="2" fill="#fbbf24" class="tw" style="animation-duration:3s"/>
+  <circle cx="300" cy="370" r="1.6" fill="#36bcf7" class="tw" style="animation-duration:4s"/>
+  <circle cx="505" cy="250" r="1.8" fill="#f472b6" class="tw" style="animation-duration:2.6s"/>
+  <circle cx="420" cy="135" r="1.4" fill="#a855f7" class="tw" style="animation-duration:3.4s"/>
+</g>
+<rect x="2" y="2" width="996" height="546" rx="20" fill="none" stroke="url(#lbd)" stroke-width="3"/>
+
+<!-- left: title + features -->
+<text x="40" y="74" class="f t">🔎 Smart Lost-and-Found</text>
+<text x="40" y="106" class="f s">Campus web app that matches lost &amp; found items automatically — explainable, private, tested</text>
+<text x="40" y="180" class="f li" style="animation-delay:.3s">🧩  Explainable matching engine · score 0–100</text>
+<text x="40" y="228" class="f li" style="animation-delay:.6s">🔐  Ownership proof + one-time 6-digit code</text>
+<text x="40" y="276" class="f li" style="animation-delay:.9s">🔔  E-mail alerts &amp; live notification bell</text>
+<text x="40" y="324" class="f li" style="animation-delay:1.2s">🛡️  Privacy by design · KVKK-ready</text>
+<text x="40" y="372" class="f li" style="animation-delay:1.5s">✅  25 automated tests · Flask + SQLite</text>
+
+<!-- right: live match panel -->
+<g transform="translate(0,85)">
+<rect x="530" y="40" width="435" height="320" rx="14" fill="#020617" opacity=".65" stroke="#334155"/>
+<circle cx="555" cy="62" r="5" fill="#ef4444"/><circle cx="573" cy="62" r="5" fill="#eab308"/><circle cx="591" cy="62" r="5" fill="#22c55e"/>
+<text x="615" y="67" class="m sm">match_engine.live</text><rect x="745" y="56" width="7" height="13" fill="#36bcf7" class="blink"/>
+
+<g class="float">
+  <rect x="550" y="84" width="170" height="86" rx="10" fill="#1e293b" stroke="#f59e0b" class="card"/>
+  <text x="564" y="106" class="f tag" fill="#f59e0b">LOST</text>
+  <text x="564" y="132" class="f it">👛 Black wallet</text>
+  <text x="564" y="154" class="f mt">Library · 30 Nov</text>
+</g>
+<g class="float2">
+  <rect x="775" y="84" width="170" height="86" rx="10" fill="#1e293b" stroke="#36bcf7" class="card"/>
+  <text x="789" y="106" class="f tag" fill="#36bcf7">FOUND</text>
+  <text x="789" y="132" class="f it">👛 Black leather wallet</text>
+  <text x="789" y="154" class="f mt">Library · 1 Dec</text>
+</g>
+<line x1="722" y1="127" x2="773" y2="127" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round" class="link" filter="url(#lgw)"/>
+<circle cx="747.5" cy="127" r="6" fill="#a855f7" class="hub" filter="url(#lgw)"/>
+<g clip-path="url(#pclip)"><rect x="530" y="80" width="40" height="96" fill="url(#beam)" class="beam"/></g>
+
+<!-- score bars: track = 40 pts -->
+<text x="550" y="204" class="f lb">Category</text><rect x="635" y="194" width="200" height="10" rx="5" fill="#1e293b"/><rect x="635" y="194" width="200" height="10" rx="5" fill="url(#bar)" class="b b1"/><text x="848" y="204" class="f pt p1">+40</text>
+<text x="550" y="228" class="f lb">Color</text><rect x="635" y="218" width="200" height="10" rx="5" fill="#1e293b"/><rect x="635" y="218" width="100" height="10" rx="5" fill="url(#bar)" class="b b2"/><text x="848" y="228" class="f pt p2">+20</text>
+<text x="550" y="252" class="f lb">Place</text><rect x="635" y="242" width="200" height="10" rx="5" fill="#1e293b"/><rect x="635" y="242" width="100" height="10" rx="5" fill="url(#bar)" class="b b3"/><text x="848" y="252" class="f pt p3">+20</text>
+<text x="550" y="276" class="f lb">Date</text><rect x="635" y="266" width="200" height="10" rx="5" fill="#1e293b"/><rect x="635" y="266" width="100" height="10" rx="5" fill="url(#bar)" class="b b4"/><text x="848" y="276" class="f pt p4">+20</text>
+
+<!-- total score -->
+<text x="550" y="306" class="f sm" style="letter-spacing:1.5px">MATCH SCORE</text>
+<g class="f big">
+  <text x="550" y="346" class="n0">0</text><text x="550" y="346" class="n40">40</text><text x="550" y="346" class="n60">60</text>
+  <text x="550" y="346" class="n80">80</text><text x="550" y="346" class="n100">100</text>
+</g>
+<text x="625" y="346" class="f st">/ 100</text>
+<g class="code"><text x="690" y="324" class="m sm">handover code</text><text x="690" y="346" class="m" font-size="18" font-weight="700" fill="#fbbf24" letter-spacing="3">482 913</text></g>
+<rect x="830" y="306" width="118" height="40" rx="20" fill="none" stroke="#22c55e" stroke-width="2" class="ring"/>
+<g class="badge">
+  <rect x="830" y="306" width="118" height="40" rx="20" fill="#16a34a" filter="url(#lgw)"/>
+  <text x="889" y="332" class="f" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">✓ MATCH</text>
+</g>
+
+</g>
+<!-- bottom: lifecycle pipeline -->
+<g transform="translate(0,78)">
+<rect x="100" y="408" width="800" height="4" rx="2" fill="#1e293b"/>
+<rect x="100" y="408" width="800" height="4" rx="2" fill="url(#trk)" class="prog"/>
+<g class="comet"><circle cx="100" cy="410" r="9" fill="#fff" opacity=".9" filter="url(#lgw)"/><circle cx="100" cy="410" r="4" fill="#fff"/></g>
+<g class="f" font-size="13" font-weight="600" text-anchor="middle" fill="#cbd5e1">
+  <circle cx="100" cy="410" r="11" fill="#f59e0b" class="k k1"/><text x="100" y="446">📝 Report</text>
+  <circle cx="300" cy="410" r="11" fill="#e879f9" class="k k2"/><text x="300" y="446">🧩 Match</text>
+  <circle cx="500" cy="410" r="11" fill="#a855f7" class="k k3"/><text x="500" y="446">🙋 Claim</text>
+  <circle cx="700" cy="410" r="11" fill="#36bcf7" class="k k4"/><text x="700" y="446">🛡️ Approve</text>
+  <circle cx="900" cy="410" r="11" fill="#22c55e" class="k k5"/><text x="900" y="446">🎉 Returned</text>
+</g>
+</g>
+</svg>

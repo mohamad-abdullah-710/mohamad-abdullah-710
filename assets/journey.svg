@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Project journey: eleven projects built in 2026">
+<defs>
+  <linearGradient id="jbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
+  <linearGradient id="jp" x1="0" x2="1"><stop offset="0" stop-color="#36bcf7"/><stop offset=".55" stop-color="#a855f7"/><stop offset=".75" stop-color="#fbbf24"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+  <linearGradient id="jb" x1="0" x2="1"><stop offset="0" stop-color="#36bcf7"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#f472b6"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <filter id="jg" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="jgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#36bcf7" stroke-opacity=".06"/>
+    <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="40 0" dur="6s" repeatCount="indefinite"/></pattern>
+  <clipPath id="jc"><rect x="2" y="2" width="996" height="236" rx="18"/></clipPath>
+</defs>
+<style>
+  .f{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
+  .lab{font-size:12.5px;font-weight:700;fill:#e2e8f0}
+  .cap{font-size:12px;font-weight:600;fill:#64748b;letter-spacing:2px}
+  .nd,.l0,.l1,.l2,.l3,.l4,.l5,.l6,.l7,.l8,.l9,.l10{transform-box:fill-box;transform-origin:center}
+  .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:dr 11s linear infinite}
+  @keyframes dr{0%{stroke-dashoffset:1000}88%,95%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .now{transform-box:fill-box;transform-origin:center;animation:nw 2s ease-out infinite}
+  @keyframes nw{from{transform:scale(1);opacity:.8}to{transform:scale(3);opacity:0}}
+  .n0{animation:n0 11s infinite}@keyframes n0{0%,0.00%{opacity:.25;transform:scale(1)}1.50%{opacity:1;transform:scale(1.5)}4.00%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l0{animation:l0 11s infinite}@keyframes l0{0%,0.00%{opacity:.35;transform:translateY(0)}2.00%{opacity:1;transform:translateY(-4px)}5.00%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n1{animation:n1 11s infinite}@keyframes n1{0%,8.79%{opacity:.25;transform:scale(1)}10.30%{opacity:1;transform:scale(1.5)}12.80%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l1{animation:l1 11s infinite}@keyframes l1{0%,8.79%{opacity:.35;transform:translateY(0)}10.80%{opacity:1;transform:translateY(4px)}13.80%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n2{animation:n2 11s infinite}@keyframes n2{0%,17.59%{opacity:.25;transform:scale(1)}19.10%{opacity:1;transform:scale(1.5)}21.60%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l2{animation:l2 11s infinite}@keyframes l2{0%,17.59%{opacity:.35;transform:translateY(0)}19.60%{opacity:1;transform:translateY(-4px)}22.60%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n3{animation:n3 11s infinite}@keyframes n3{0%,26.39%{opacity:.25;transform:scale(1)}27.90%{opacity:1;transform:scale(1.5)}30.40%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l3{animation:l3 11s infinite}@keyframes l3{0%,26.39%{opacity:.35;transform:translateY(0)}28.40%{opacity:1;transform:translateY(4px)}31.40%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n4{animation:n4 11s infinite}@keyframes n4{0%,35.19%{opacity:.25;transform:scale(1)}36.70%{opacity:1;transform:scale(1.5)}39.20%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l4{animation:l4 11s infinite}@keyframes l4{0%,35.19%{opacity:.35;transform:translateY(0)}37.20%{opacity:1;transform:translateY(-4px)}40.20%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n5{animation:n5 11s infinite}@keyframes n5{0%,43.99%{opacity:.25;transform:scale(1)}45.50%{opacity:1;transform:scale(1.5)}48.00%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l5{animation:l5 11s infinite}@keyframes l5{0%,43.99%{opacity:.35;transform:translateY(0)}46.00%{opacity:1;transform:translateY(4px)}49.00%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n6{animation:n6 11s infinite}@keyframes n6{0%,52.79%{opacity:.25;transform:scale(1)}54.30%{opacity:1;transform:scale(1.5)}56.80%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l6{animation:l6 11s infinite}@keyframes l6{0%,52.79%{opacity:.35;transform:translateY(0)}54.80%{opacity:1;transform:translateY(-4px)}57.80%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n7{animation:n7 11s infinite}@keyframes n7{0%,61.59%{opacity:.25;transform:scale(1)}63.10%{opacity:1;transform:scale(1.5)}65.60%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l7{animation:l7 11s infinite}@keyframes l7{0%,61.59%{opacity:.35;transform:translateY(0)}63.60%{opacity:1;transform:translateY(4px)}66.60%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n8{animation:n8 11s infinite}@keyframes n8{0%,70.39%{opacity:.25;transform:scale(1)}71.90%{opacity:1;transform:scale(1.5)}74.40%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l8{animation:l8 11s infinite}@keyframes l8{0%,70.39%{opacity:.35;transform:translateY(0)}72.40%{opacity:1;transform:translateY(-4px)}75.40%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n9{animation:n9 11s infinite}@keyframes n9{0%,79.19%{opacity:.25;transform:scale(1)}80.70%{opacity:1;transform:scale(1.5)}83.20%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l9{animation:l9 11s infinite}@keyframes l9{0%,79.19%{opacity:.35;transform:translateY(0)}81.20%{opacity:1;transform:translateY(4px)}84.20%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}.n10{animation:n10 11s infinite}@keyframes n10{0%,87.99%{opacity:.25;transform:scale(1)}89.50%{opacity:1;transform:scale(1.5)}92.00%,95%{opacity:1;transform:scale(1)}100%{opacity:.25}}.l10{animation:l10 11s infinite}@keyframes l10{0%,87.99%{opacity:.35;transform:translateY(0)}90.00%{opacity:1;transform:translateY(-4px)}93.00%,95%{opacity:1;transform:translateY(0)}100%{opacity:.35}}
+</style>
+<g clip-path="url(#jc)"><rect width="1000" height="240" fill="url(#jbg)"/><rect width="1000" height="240" fill="url(#jgrid)"/></g>
+<rect x="2" y="2" width="996" height="236" rx="18" fill="none" stroke="url(#jb)" stroke-width="2"/>
+<text x="500.0" y="226" text-anchor="middle" class="f cap">BUILD JOURNEY · 11 PROJECTS · 2026</text>
+<path id="jpath" d="M60.0 120.0 C74.7 125.4 118.7 149.0 148.0 152.3 C177.3 155.7 206.7 148.7 236.0 140.0 C265.3 131.3 294.7 108.7 324.0 100.0 C353.3 91.3 382.7 84.3 412.0 87.7 C441.3 91.0 470.7 109.2 500.0 120.0 C529.3 130.8 558.7 149.0 588.0 152.3 C617.3 155.7 646.7 148.7 676.0 140.0 C705.3 131.3 734.7 108.7 764.0 100.0 C793.3 91.3 822.7 84.3 852.0 87.7 C881.3 91.0 925.3 114.6 940.0 120.0" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M60.0 120.0 C74.7 125.4 118.7 149.0 148.0 152.3 C177.3 155.7 206.7 148.7 236.0 140.0 C265.3 131.3 294.7 108.7 324.0 100.0 C353.3 91.3 382.7 84.3 412.0 87.7 C441.3 91.0 470.7 109.2 500.0 120.0 C529.3 130.8 558.7 149.0 588.0 152.3 C617.3 155.7 646.7 148.7 676.0 140.0 C705.3 131.3 734.7 108.7 764.0 100.0 C793.3 91.3 822.7 84.3 852.0 87.7 C881.3 91.0 925.3 114.6 940.0 120.0" fill="none" stroke="url(#jp)" stroke-width="3.5" stroke-linecap="round" pathLength="1000" class="draw" filter="url(#jg)"/>
+<circle cx="60" cy="120.0" r="15" fill="#36bcf7" opacity=".12"/>
+<circle cx="60" cy="120.0" r="8" fill="#36bcf7" class="nd n0" filter="url(#jg)"/>
+<g class="l0"><text x="60" y="90.0" text-anchor="middle" class="f lab">💬 Quote Spec</text></g>
+<circle cx="148" cy="152.3" r="15" fill="#4fb0f5" opacity=".12"/>
+<circle cx="148" cy="152.3" r="8" fill="#4fb0f5" class="nd n1" filter="url(#jg)"/>
+<g class="l1"><text x="148" y="192.3" text-anchor="middle" class="f lab">🧠 Prompt Lab</text></g>
+<circle cx="236" cy="140.0" r="15" fill="#6aa4f4" opacity=".12"/>
+<circle cx="236" cy="140.0" r="8" fill="#6aa4f4" class="nd n2" filter="url(#jg)"/>
+<g class="l2"><text x="236" y="110.0" text-anchor="middle" class="f lab">🔗 Link Shortener</text></g>
+<circle cx="324" cy="100.0" r="15" fill="#8598f3" opacity=".12"/>
+<circle cx="324" cy="100.0" r="8" fill="#8598f3" class="nd n3" filter="url(#jg)"/>
+<g class="l3"><text x="324" y="140.0" text-anchor="middle" class="f lab">🌍 MCP Server</text></g>
+<circle cx="412" cy="87.7" r="15" fill="#a855f7" opacity=".12"/>
+<circle cx="412" cy="87.7" r="8" fill="#a855f7" class="nd n4" filter="url(#jg)"/>
+<g class="l4"><text x="412" y="57.7" text-anchor="middle" class="f lab">✅ Habit Tracker</text></g>
+<circle cx="500" cy="120.0" r="15" fill="#c05bd9" opacity=".12"/>
+<circle cx="500" cy="120.0" r="8" fill="#c05bd9" class="nd n5" filter="url(#jg)"/>
+<g class="l5"><text x="500" y="160.0" text-anchor="middle" class="f lab">🍳 Recipe Agents</text></g>
+<circle cx="588" cy="152.3" r="15" fill="#d861bb" opacity=".12"/>
+<circle cx="588" cy="152.3" r="8" fill="#d861bb" class="nd n6" filter="url(#jg)"/>
+<g class="l6"><text x="588" y="122.3" text-anchor="middle" class="f lab">🛡️ Secure Bookstore</text></g>
+<circle cx="676" cy="140.0" r="15" fill="#fbbf24" opacity=".12"/>
+<circle cx="676" cy="140.0" r="8" fill="#fbbf24" class="nd n7" filter="url(#jg)"/>
+<g class="l7"><text x="676" y="180.0" text-anchor="middle" class="f lab">🔎 Lost-and-Found</text></g>
+<circle cx="764" cy="100.0" r="15" fill="#f472b6" opacity=".12"/>
+<circle cx="764" cy="100.0" r="8" fill="#f472b6" class="nd n8" filter="url(#jg)"/>
+<g class="l8"><text x="764" y="70.0" text-anchor="middle" class="f lab">🎟️ RSVPly</text></g>
+<circle cx="852" cy="87.7" r="15" fill="#f98aa0" opacity=".12"/>
+<circle cx="852" cy="87.7" r="8" fill="#f98aa0" class="nd n9" filter="url(#jg)"/>
+<g class="l9"><text x="852" y="127.7" text-anchor="middle" class="f lab">🔀 LLM Gateway</text></g>
+<circle cx="940" cy="120.0" r="15" fill="#22c55e" opacity=".12"/>
+<circle cx="940" cy="120.0" r="8" fill="#22c55e" class="nd n10" filter="url(#jg)"/>
+<g class="l10"><text x="940" y="90.0" text-anchor="middle" class="f lab">📦 ReorderAI</text></g>
+<circle cx="940" cy="120.0" r="8" fill="none" stroke="#22c55e" stroke-width="2" class="now"/>
+<g>
+  <circle r="10" fill="#fff" opacity=".35" filter="url(#jg)"/><circle r="4.5" fill="#fff"/>
+  <animateMotion dur="11s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.88;1" calcMode="linear"><mpath href="#jpath"/></animateMotion>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.88;.92;1" dur="11s" repeatCount="indefinite"/>
+</g>
+</svg>
