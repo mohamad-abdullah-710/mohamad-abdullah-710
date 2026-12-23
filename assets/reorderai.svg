@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="ReorderAI: AI agent that predicts stock shortages">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="ReorderAI: AI agent that predicts stock shortages">
 <defs>
   <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
   <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#36bcf7"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#f472b6"/>
@@ -12,15 +12,21 @@
   @keyframes in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
   .mono{font:13px 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace;fill:#64748b}
   .alert{font:700 13px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#fff}
+.k0{opacity:.25;transform-box:fill-box;transform-origin:center;animation:k0 8s infinite}@keyframes k0{0%,0.0%{opacity:.25;transform:scale(1)}2.0%{opacity:1;transform:scale(1.45)}6.0%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+.k1{opacity:.25;transform-box:fill-box;transform-origin:center;animation:k1 8s infinite}@keyframes k1{0%,26.6%{opacity:.25;transform:scale(1)}28.7%{opacity:1;transform:scale(1.45)}32.7%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+.k2{opacity:.25;transform-box:fill-box;transform-origin:center;animation:k2 8s infinite}@keyframes k2{0%,53.2%{opacity:.25;transform:scale(1)}55.3%{opacity:1;transform:scale(1.45)}59.3%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+.k3{opacity:.25;transform-box:fill-box;transform-origin:center;animation:k3 8s infinite}@keyframes k3{0%,79.9%{opacity:.25;transform:scale(1)}82.0%{opacity:1;transform:scale(1.45)}86.0%,94%{opacity:1;transform:scale(1)}100%{opacity:.25}}
+.st{font:600 15px 'Segoe UI', Arial, sans-serif;fill:#cbd5e1}.pg{transform-box:fill-box;transform-origin:left center;animation:pg 8s linear infinite}@keyframes pg{0%{transform:scaleX(0)}80%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}.dot{animation:dt 8s linear infinite}@keyframes dt{0%{transform:translateX(0);opacity:1}80%,94%{transform:translateX(740px);opacity:1}100%{transform:translateX(740px);opacity:0}}
 </style>
-<rect x="2" y="2" width="996" height="376" rx="20" fill="url(#cbg)" stroke="url(#bd)" stroke-width="3"/>
+<rect x="2" y="2" width="996" height="496" rx="20" fill="url(#cbg)" stroke="url(#bd)" stroke-width="3"/>
 <text x="40" y="70" class="t">📦 ReorderAI</text>
 <text x="40" y="102" class="s">AI agent that predicts stock shortages before they happen</text>
-<text x="40" y="160" class="li" style="animation-delay:.3s">🧠  Monitor agent · Google ADK + Gemini</text>
-<text x="40" y="198" class="li" style="animation-delay:.6s">🌦️  Live weather risk at supplier locations</text>
-<text x="40" y="236" class="li" style="animation-delay:.9s">📊  Risk-scored purchase orders</text>
-<text x="40" y="274" class="li" style="animation-delay:1.2s">✅  Human approval before any order</text>
-<text x="40" y="312" class="li" style="animation-delay:1.5s">📱  Mobile view · EN · TR · AR</text>
+<text x="40" y="148" class="li" style="animation-delay:0.3s">🧠  3 AI agents · Google ADK + Gemini</text>
+<text x="40" y="182" class="li" style="animation-delay:0.6s">🌦️  Weather, currency, price &amp; news risk</text>
+<text x="40" y="216" class="li" style="animation-delay:0.9s">📈  7-day demand forecast from sales data</text>
+<text x="40" y="250" class="li" style="animation-delay:1.2s">✅  Human approval before any order</text>
+<text x="40" y="284" class="li" style="animation-delay:1.5s">🔐  Accounts, admin page &amp; order history</text>
+<text x="40" y="318" class="li" style="animation-delay:1.8s">📱  iPad / iPhone view · EN · TR · AR</text>
 <!-- mini dashboard -->
 <rect x="535" y="50" width="430" height="300" rx="14" fill="#020617" opacity=".6" stroke="#334155"/>
 <circle cx="560" cy="75" r="5" fill="#ef4444"/><circle cx="578" cy="75" r="5" fill="#eab308"/><circle cx="596" cy="75" r="5" fill="#22c55e"/>
@@ -34,4 +40,13 @@
 </g>
 <!-- scanning line over the chart -->
 <rect x="555" y="100" width="2" height="230" fill="#36bcf7" filter="url(#gw)"><animate attributeName="x" values="555;948;555" dur="5s" repeatCount="indefinite"/></rect>
+<g transform="translate(325 56)"><rect x="-4" y="-18" width="128" height="30" rx="15" fill="#16a34a" filter="url(#gw)"><animate attributeName="opacity" values="1;.55;1" dur="2s" repeatCount="indefinite"/></rect><text x="60" y="2" text-anchor="middle" class="alert">✓ COMPLETED</text></g>
+<!-- agent pipeline -->
+<rect x="130" y="412" width="740" height="4" rx="2" fill="#1e293b"/>
+<rect x="130" y="412" width="740" height="4" rx="2" fill="url(#bd)" class="pg"/>
+<circle cx="130" cy="414" r="11" fill="#36bcf7" class="k0"/><text x="130" y="452" text-anchor="middle" class="st">👀 Monitor</text>
+<circle cx="377" cy="414" r="11" fill="#a855f7" class="k1"/><text x="377" y="452" text-anchor="middle" class="st">📈 Forecast</text>
+<circle cx="623" cy="414" r="11" fill="#f472b6" class="k2"/><text x="623" y="452" text-anchor="middle" class="st">🛒 Draft order</text>
+<circle cx="870" cy="414" r="11" fill="#22c55e" class="k3"/><text x="870" y="452" text-anchor="middle" class="st">✅ You approve</text>
+<circle cx="130" cy="414" r="6" fill="#fff" filter="url(#gw)" class="dot"/>
 </svg>
